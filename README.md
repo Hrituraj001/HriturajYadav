@@ -1,6 +1,6 @@
 <img src="masterhead.gif" alt="MasterHead" width="100%" />
 
-# <h1 align="center">👋 Hello, I'm Pratham Rai</h1>
+# <h1 align="center">👋 Hello, I'm Hrituraj Yadav</h1>
 
 <h3 align="center">🎯 Passionate Developer | Curious Learner | Tech Explorer</h3>
 
